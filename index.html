@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cellar · a key-value store you can watch work</title>
+<meta name="description" content="A small log-structured key-value store that runs in your browser: write to a log, flush it to immutable segments, compact them, and crash it to see the log replay.">
+<meta name="color-scheme" content="light">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="wrap">
+  <a class="wordmark" href="#/">CELLAR<span>.</span></a>
+  <p class="meta">a log-structured store you can watch</p>
+</header>
+
+<main class="wrap" id="app">
+  <div id="view"></div>
+</main>
+
+<footer class="wrap">
+  <p class="credit">A project by Sandeep Sagar</p>
+  <p class="fine">A single-process teaching store, not a database you should trust with anything. Everything it writes is kept in this browser.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
